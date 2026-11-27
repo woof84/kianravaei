@@ -123,6 +123,11 @@ performances:
     venue: Constellation
     performers: OLEA Ensemble
     city_state: Chicago, IL
+  - performance_date: 6 FEB 2027
+    performance_title: California Suite
+    venue: Musica del Vivo
+    performers: Alessandro Pace, flute; Jacopo Feresin, piano
+    city_state: Rome, Italy
   - performance_date: 13 DEC 2026
     performance_title: Parvāneh
     venue: NuovoSound Ensemble
