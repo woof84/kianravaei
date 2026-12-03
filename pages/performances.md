@@ -8,6 +8,12 @@ performances:
     venue: Anchorage Chamber Music Festival
     city_state: Anchorage, AK
     url: https://www.anchoragechambermusicfestival.org/calendar/eastern
+  - performance_date: 16 MAY 2027
+    performance_title: Rondo Capriccioso
+    venue: Dresdner Musikfestspiele
+    performers: Hina &amp; Fiona
+    city_state: Dresden, Germany
+    url: https://www.musikfestspiele.com/en/program/events/detail/hina-fiona/745
   - performance_date: 15 MAY 2027
     performance_title: New Work
     venue: Zipper Hall at the Colburn School
@@ -162,6 +168,11 @@ performances:
     performers: The U.S. Air Force Band Air Force Strings
     city_state: Washington, D.C.
     url: https://www.kennedy-center.org/whats-on/millennium-stage/2026/november/united-states-air-force-band/
+  - performance_date: 12 NOV 2026
+    performance_title: Rondo Capriccioso
+    venue: Wigmore Hall
+    performers: Hina &amp; Fiona
+    city_state: London, UK
   - performance_date: 8 NOV 2026
     performance_title: Variations on &quot;This Land is Your Land&quot;
     venue: Blanco Performing Arts
