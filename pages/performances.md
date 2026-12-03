@@ -144,6 +144,11 @@ performances:
     venue: Los Angeles Chamber Orchestra
     performers: Kian Ravaei, speaker
     city_state: Los Angeles, CA
+  - performance_date: 7 DEC 2026
+    performance_title: Ecstasies
+    venue: MISE-EN_PLACE
+    performers: Tactus Ensemble at Manhattan School of Music (Claire Cathey, flute)
+    city_state: New York, NY
   - performance_date: 28 NOV 2026
     performance_title: Variations on &quot;This Land is Your Land&quot; (Version for Solo Piano)
     venue: Elbphilharmonie Hamburg
