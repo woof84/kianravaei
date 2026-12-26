@@ -1082,6 +1082,11 @@ performances:
     city_state: San Francisco, CA
     performers: Yvette Cornelia Holzwarth, violin; Kate Myers, dancer
     url: https://events.humanitix.com/helen-wicks-works-with-alive-and-well-productions-sf-international-arts-festival?fbclid=PAZXh0bgNhZW0CMTEAAabMcRFABJsB6tESvhOpRA8GSx3OR2iEw_uTxln-eTlfK8-RUThrUXrHuW4_aem_eKxpq_-HkWbkG1DxAFbw3A
+  - performance_date: 30 APR 2025
+    performance_title: Latif
+    venue: Queens College
+    city_state: New York, NY
+    performers: Robert Feifan Hurley, cello; Oliver Rivera, piano
   - performance_date: 8 APR 2025
     performance_title: Variations on &quot;This Land is Your Land&quot; (Version for Solo Piano)
     venue: Meany Center for the Performing Arts at University of Washington
@@ -1089,7 +1094,7 @@ performances:
     performers: Lara Downes, piano
     url: https://meanycenter.org/tickets/2025-04/production/lara-downes
     ignore_string: Variations on &quot;This Land is Your Land&quot;
-  - performance_date: 06 APR 2025
+  - performance_date: 6 APR 2025
     performance_title: Advertisements (Version for Soprano & Guitar) (Excerpts)
     venue: Desert Hot Springs Classical Concerts
     city_state: Desert Hot Springs, CA
